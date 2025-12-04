@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: UNLICENSED
 pragma solidity ^0.8.9;
-//https://sepolia.etherscan.io/address/0x1cA9Efb6C1605f191bE9A24b2D16576d02bd8d39#code
+//https://sepolia.etherscan.io/address/0xE4d1821FeFae0e19AD6a74751f667383DCED3c64#code
 interface IDataTypesPractice {
     function getInt256() external view returns (int256);
 
@@ -86,11 +86,8 @@ contract DataTypesPractice is IDataTypesPractice {
         uint256 v1 = 1;
         uint256 v2 = 2;
 
-
         uint256 base = v1 + v2;
 
-        uint256 exponent = (v2 * v2) * (v2 + v2 + v1);
-
-        return base ** exponent;
+        return base ** 20;
     }
 }
