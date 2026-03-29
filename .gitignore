@@ -13,3 +13,43 @@ states/
 # Optional
 .env
 .env.local
+
+# GoLand module files
+.idea/*.iml
+
+### Go ###
+# Збірки
+bin/
+build/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Тестові артефакти
+*.test
+
+# Кеші Go
+/go.work
+/go.work.sum
+*.out
+
+# Vendor (якщо не хочеш комітити)
+# vendor/
+
+### JetBrains GoLand ###
+# User-specific stuff
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+
+# AWS, GCP, Azure credentials (якщо GoLand інтегрується)
+.idea/**/aws.xml
+.idea/**/clouds.xml
+
+
+.idea/
